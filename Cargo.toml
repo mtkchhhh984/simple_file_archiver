@@ -1,0 +1,9 @@
+[package]
+name = "simple_file_archiver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+flate2 = "1.0"  # Для стиснення DEFLATE
+clap = { version = "4.3", features = ["derive"] }  # Для обробки аргументів командного рядка
+chrono = "0.4"
